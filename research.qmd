@@ -12,15 +12,17 @@ and computational social science.
 
 #### **Working/Recent papers**  
 
+* [Uncovering Hidden Populations: A Network-Based Approach to Estimate Child Trafficking Prevalence](https://osf.io/preprints/socarxiv/f58xj_v1)
+
 * [Partisan differences in health behaviors can impact respiratory disease dynamics](https://www.medrxiv.org/content/10.64898/2026.01.14.26344076v1)
 
 * [Social Network Structure Rivals Smoking and Income as a Predictor of U.S. County Mortality](https://osf.io/preprints/socarxiv/kvmx6_v1)
 
 * [Fertility measurement in data-constrained settings: possibilities and limitations of a Facebook-recruited network reporting survey in Senegal](https://www.demogr.mpg.de/en/publications_databases_6118/publications_1904/mpidr_working_papers/fertility_measurement_in_data_constrained_settings_possibilities_and_limitations_of_a_facebook_recruited_9002)
 
-* [How accurate are survey-based estimates of adult mortality? Benchmarking sibling and network methods against vital records in 27 Brazilian cities](https://osf.io/preprints/socarxiv/x5ywv_v2)
-
 #### **Selected publications** (see [CV](cv/cv.html) for a full list):
+
+* [How accurate are survey-based estimates of adult mortality? Benchmarking sibling and network methods against vital records in 27 Brazilian cities](https://osf.io/preprints/socarxiv/x5ywv_v2) (forthcoming in *Demography*)
 
 * [Estimating death rates in complex humanitarian emergencies using the network survival method](https://academic.oup.com/aje/article-abstract/195/1/49/8126368)  
 

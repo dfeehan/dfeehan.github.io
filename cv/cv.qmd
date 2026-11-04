@@ -83,6 +83,8 @@ feehan\@berkeley.edu
 
 ## Peer-reviewed publications
 
+- How accurate are survey-based estimates of adult mortality? Benchmarking sibling and network methods against vital records in 27 Brazilian cities (forthcoming in *Demography*; [preprint](https://osf.io/preprints/socarxiv/x5ywv_v2))
+
 -   @breen_estimating_2025
 
 -   @breen_new_2025
@@ -129,13 +131,14 @@ feehan\@berkeley.edu
 
 ## Working papers
 
+* [Uncovering Hidden Populations: A Network-Based Approach to Estimate Child Trafficking Prevalence](https://osf.io/preprints/socarxiv/f58xj_v1)
+
 * [Partisan differences in health behaviors can impact respiratory disease dynamics](https://www.medrxiv.org/content/10.64898/2026.01.14.26344076v1)
 
 * [Social Network Structure Rivals Smoking and Income as a Predictor of U.S. County Mortality](https://osf.io/preprints/socarxiv/kvmx6_v1)
 
 * [Fertility measurement in data-constrained settings: possibilities and limitations of a Facebook-recruited network reporting survey in Senegal](https://www.demogr.mpg.de/en/publications_databases_6118/publications_1904/mpidr_working_papers/fertility_measurement_in_data_constrained_settings_possibilities_and_limitations_of_a_facebook_recruited_9002)
 
-* [How accurate are survey-based estimates of adult mortality? Benchmarking sibling and network methods against vital records in 27 Brazilian cities](https://osf.io/preprints/socarxiv/x5ywv_v2)
 
 <!--- TODO - Abortion / confidantes paper-->
 
@@ -162,11 +165,13 @@ TODO ADD
 
 -->
 
--   2024 to present - PI, NIH/NIA R21 "Novel methods for estimating adult mortality using a survey"
+- 2026 to present - PI, NIH/NIMH R25 "Short Course on Machine Learning and Emerging AI Technologies"
+
+-  2024 to present - PI, NIH/NIA R21 "Novel methods for estimating adult mortality using a survey"
 
 -   2024  - PI, Berkeley Center for the Economics and Demography of Aging pilot grant, "Evaluating humanitarian surveys as a potential resource for understanding mortality in Sub-Saharan Africa"
 
--   2022 to present Co-I, NIH/NICHD "Berkeley Formal Demography Workshop." This R25 funds five years of Berkeley's successful Formal Demography Workshop.
+-   2022 to 2026 Co-I, NIH/NICHD "Berkeley Formal Demography Workshop." This R25 funds five years of Berkeley's successful Formal Demography Workshop.
 
 -   2022 to present PI - NIH/NICHD T32 "Interdisciplinary Training in Demography"
 
