@@ -16,7 +16,7 @@ and computational social science.
 
 * [Partisan differences in health behaviors can impact respiratory disease dynamics](https://www.medrxiv.org/content/10.64898/2026.01.14.26344076v1)
 
-* [Social Network Structure Rivals Smoking and Income as a Predictor of U.S. County Mortality](https://osf.io/preprints/socarxiv/kvmx6_v1)
+* [Social Network Structure Rivals Smoking and Income as a Predictor of U.S. County Mortality](https://osf.io/preprints/socarxiv/kvmx6_v4)
 
 * [Fertility measurement in data-constrained settings: possibilities and limitations of a Facebook-recruited network reporting survey in Senegal](https://www.demogr.mpg.de/en/publications_databases_6118/publications_1904/mpidr_working_papers/fertility_measurement_in_data_constrained_settings_possibilities_and_limitations_of_a_facebook_recruited_9002)
 
